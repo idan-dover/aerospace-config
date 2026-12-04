@@ -220,7 +220,7 @@ automatically-unhide-macos-hidden-apps = false
 [[on-window-detected]]
     # Claude
     if.app-id = 'com.anthropic.claudefordesktop'
-    run = 'move-node-to-workspace 3'
+    run = 'move-node-to-workspace 2'
 
 [[on-window-detected]]
     # VSCode
